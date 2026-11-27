@@ -1,0 +1,62 @@
+# Brainstorming and decisions
+
+Last updated: 2026-11-26
+
+## Audience and purpose
+
+The primary audience is recruiters and engineering hiring teams following a job application link. The page should quickly answer: Who is this engineer? What can they do? What relevant work have they done? How can I contact them or read their resume?
+
+## Proposed content order
+
+1. Introduction: public name, specific engineering headline, and a short summary.
+2. Experience: a few concrete contributions or problems solved, with outcomes where the user can substantiate them.
+3. Skills: a focused selection supported by experience.
+4. Resume and contact: clear links to the approved PDF and selected professional profiles.
+5. Projects, later: add only when projects are ready to share.
+
+The final order can change with the supplied content. Professional experience can provide useful evidence without publishing employer code or confidential details.
+
+## Visual ideas to evaluate
+
+These are options, not requirements:
+
+- Minimal editorial layout with strong typography and one accent color.
+- A restrained engineering style with subtle code-inspired details.
+- A warmer personal style with a portrait and a conversational introduction.
+
+Favor clear hierarchy, whitespace, and readable text. Animation, dark mode, a portrait, and decorative effects are optional. The page should feel complete without them.
+
+## Decisions and rationale
+
+| Topic | Current direction | Status / rationale |
+| --- | --- | --- |
+| Website purpose | Job application profile | Confirmed by user |
+| Personal projects | Add later | Confirmed: not ready now |
+| Initial layout | One page | Proposal: fits the initial content |
+| Frontend | React + TypeScript + Vite | Proposal: React can compile to static assets |
+| Hosting | GitHub Pages free tier | Discussed option: serves the production files without a managed backend |
+| Routing | Section anchors | Proposal: avoids unnecessary route handling for one page |
+| Custom domain | Optional, later | No purchase needed for the initial URL |
+| Contact | Email and/or professional links | Pending user's public contact preference |
+| Projects section | Omit until ready | Proposal: keep the published page complete |
+
+## Information needed as work progresses
+
+- Preferred public name and engineering headline.
+- Roles, specializations, and audience to emphasize.
+- Short biography and approved professional experience highlights.
+- Technologies actually used and level of experience to communicate.
+- Public LinkedIn/GitHub URLs and preferred contact method.
+- Whether to offer an approved resume PDF and/or portrait.
+- Preferred visual direction and any reference websites.
+- GitHub account, repository destination, and desired public URL before deployment.
+
+Do not request every detail at once if it is not needed for the next step. Do not fill gaps with invented facts.
+
+## Hosting references
+
+- [GitHub Pages overview](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages)
+- [Vite deployment to GitHub Pages](https://vite.dev/guide/static-deploy.html#github-pages)
+- [GitHub Pages custom domains](https://docs.github.com/en/pages/configuring-a-custom-domain-for-your-github-pages-site/about-custom-domains-and-github-pages)
+
+A browser-rendered React app can be hosted as static files. A backend or server-side rendering would require a separate service or a different deployment approach. Recheck provider terms and deployment instructions when implementing.
