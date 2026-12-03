@@ -7,8 +7,7 @@ function App() {
         <h1>Mishal Kizhakkam Kulangara</h1>
         <p>Software Engineer</p>
         <p>
-          Based in Magdeburg, Germany ·{' '}
-          <a href="mailto:mishalkk366@gmail.com">mishalkk366@gmail.com</a> ·{' '}
+          Based in Germany ·{' '}
           <a
             href="https://www.linkedin.com/in/mishalkizhakkamkulangara"
             target="_blank"
@@ -53,33 +52,25 @@ function App() {
           </p>
           <ul>
             <li>
-              Built a reusable Azure hosting setup with Terraform and
-              Terragrunt. It uses managed identities between Azure services and
-              GitHub Actions with federated credentials to provision
-              infrastructure, build containers, push images to Azure Container
-              Registry, and deploy to Azure Web Apps. It saved developers
-              without DevOps experience an estimated two or more days of setup.
+              Built a reusable Azure deployment setup with Terraform and
+              Terragrunt, saving developers an estimated two or more days of
+              setup time.
             </li>
             <li>
-              Worked on backend functionality plus React pages and components
-              for Test Gen, an AI app for semantic test-case search and test
-              instruction generation.
+              Contributed backend features and React components to an AI tool
+              for finding test cases and generating test instructions.
             </li>
             <li>
-              Built an energy-monitoring app with Django and React. It pulls
-              machine energy-use data into a dashboard and creates downloadable
-              PDF reports covering energy usage and machine states.
+              Built a Django and React dashboard for monitoring equipment energy
+              use and generating reports.
             </li>
             <li>
-              Built Databricks data pipelines that brought together and
-              transformed machine logs, parameter records, and time-series data
-              for machine-issue classification.
+              Built Databricks pipelines to prepare equipment data for
+              classification.
             </li>
             <li>
-              Used SHAP and LIME to look at changes in machine properties and
-              sensor readings across machine-stop classes, then connected those
-              patterns to a cause-and-remedy table for diagnosis and corrective
-              action.
+              Used SHAP and LIME to interpret model predictions and support
+              equipment troubleshooting.
             </li>
           </ul>
         </article>
@@ -96,9 +87,8 @@ function App() {
               same time, mainly using Python, Django, PostgreSQL, and MySQL.
             </li>
             <li>
-              Built the backend for a React dashboard that tracked paint
-              production machines in 15 countries: locations, operating status,
-              production volume, paint type, and colour.
+              Built the backend for a React dashboard that monitored
+              manufacturing equipment across multiple countries.
             </li>
             <li>
               Used complex SQL and Celery background jobs to shape machine data
@@ -106,15 +96,12 @@ function App() {
               developer on Django REST Framework APIs.
             </li>
             <li>
-              Helped build an early computer-vision solution using face
-              detection and YOLO to check protective-equipment compliance in
-              secure hospital zones during COVID-19. It was adopted and later
-              expanded.
+              Helped build a computer-vision tool for checking protective
+              equipment compliance. The tool was adopted and later expanded.
             </li>
             <li>
-              Added a chatbot to an existing client web app for order tracking,
-              status checks, and booking rescheduling, reducing routine
-              customer-support requests.
+              Added a chatbot to a client web app to handle common inquiries
+              and reduce routine customer-support requests.
             </li>
             <li>
               Wrote PyTest unit tests and improved the performance and
@@ -131,14 +118,13 @@ function App() {
           <h3>M.Sc. in Digital Engineering</h3>
           <p>
             Otto von Guericke University Magdeburg · October 2023 – expected
-            October 2027 · GPA: 2.0 (German scale)
+            October 2027
           </p>
         </article>
         <article>
           <h3>B.Tech. in Computer Science and Engineering</h3>
           <p>
-            TKM Institute of Technology · June 2017 – March 2021 · GPA: 2.2
-            (German scale)
+            TKM Institute of Technology · June 2017 – March 2021
           </p>
         </article>
       </section>

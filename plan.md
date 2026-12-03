@@ -1,6 +1,6 @@
 # Profile website plan
 
-Last updated: 2026-11-26
+Last updated: 2026-12-03
 
 ## Objective
 
@@ -8,23 +8,27 @@ Create a professional personal website that can be submitted as a profile URL in
 
 ## Current status
 
-Planning documents created. No application code, dependencies, GitHub remote, or deployment has been inspected or configured. No website has been published.
+The React, TypeScript, and Vite application has been scaffolded. Initial résumé-based content and a GitHub Pages workflow have been created on the `dev` branch. The production deployment has not yet succeeded; the workflow must be merged to `main`, GitHub Pages must use GitHub Actions, and the live page must be verified.
 
 ## Confirmed requirements
 
 - The owner is a software engineer applying for jobs.
 - The website should present a professional profile.
-- Personal projects are planned for the future and are not available for the initial release.
 - Hosting cost is a concern. React and free GitHub Pages hosting have been discussed as a viable approach.
+- The public GitHub Pages destination is `https://mishalkk.github.io/`.
+- The owner supplied a résumé as the source for the initial profile content.
+- Use LinkedIn for public contact, show Germany as the profile location, omit GPAs and the résumé PDF, and describe employer and client work without internal names or implementation details.
+- The visual direction is a dark, gothic-inspired archival profile: an almost-black background, warm light text, traditional serif display typography, restrained accents, and subtle ornamental details. It must remain readable and professional for recruiters.
+- The initial site will use multiple pages rather than a single long page.
 
 ## Working proposal
 
 - React + TypeScript + Vite.
-- A single responsive page with anchor navigation.
+- A responsive multi-page profile with Home, Experience, Profile, and Publications pages. Add a Projects page only when public projects are ready.
 - Free GitHub Pages hosting, initially using its supplied URL.
 - No backend or database in the initial release.
-- Introduction, relevant skills, experience highlights, professional links, and an approved resume download where content is available.
-- No empty projects section. Add projects when there is something useful to show.
+- Introduction, relevant skills, experience highlights, professional links, and publications.
+- Include résumé projects only where they add useful evidence; do not add empty project cards.
 
 The stack and section details remain proposals until implementation begins or the user chooses otherwise.
 
@@ -34,22 +38,23 @@ The stack and section details remain proposals until implementation begins or th
 
 - [x] Capture the purpose, initial scope, and hosting discussion.
 - [x] Create persistent agent instructions, a plan, and brainstorming notes.
-- [ ] Obtain preferred public name, headline, short biography, target roles, and relevant experience.
-- [ ] Obtain approved skills, professional links, contact preference, and optional resume PDF.
-- [ ] Choose visual direction and whether to use a portrait.
-- [ ] Confirm the proposed stack and the intended GitHub account/repository when needed.
+- [x] Obtain public name, role, biography, relevant experience, skills, and professional links from the supplied résumé.
+- [x] Obtain résumé project and publication details from the supplied résumé.
+- [x] Choose visual direction: a dark, gothic-inspired archival profile. A portrait remains undecided.
+- [x] Confirm React, TypeScript, Vite, and the GitHub repository destination.
 
 ### 2. Initial implementation
 
-- [ ] Scaffold the application and development scripts.
-- [ ] Build the responsive layout and reusable components where useful.
-- [ ] Add approved content and professional links.
+- [x] Scaffold the application and development scripts.
+- [ ] Build the responsive multi-page layout and reusable components where useful. Establish the dark archival visual system before styling the individual pages.
+- [x] Add résumé-based content and professional links.
+- [x] Apply the public profile privacy choices to the site content.
 - [ ] Add page title, description, favicon, and social preview metadata once public details and the final URL are known.
-- [ ] Resolve or remove placeholders before publication.
+- [ ] Review all public wording, claims, contact details, and links before publication.
 
 ### 3. Verification
 
-- [ ] Run the production build and configured lint/type checks.
+- [x] Run the production build and configured lint/type checks.
 - [ ] Check mobile and desktop layouts.
 - [ ] Check keyboard navigation, focus, contrast, and reduced motion.
 - [ ] Check links, section anchors, and any resume download.
@@ -57,9 +62,12 @@ The stack and section details remain proposals until implementation begins or th
 
 ### 4. Publication
 
-- [ ] Determine whether the destination is `username.github.io` or `username.github.io/repository-name/`.
-- [ ] Set the matching Vite base path and prepare a GitHub Actions deployment workflow.
-- [ ] Obtain authorization to publish and configure the destination if not already provided.
+- [x] Determine the destination: `mishalkk.github.io`, a user site served from `/`.
+- [x] Use the matching Vite base path. Vite's default `/` base is correct for this user site.
+- [x] Prepare a GitHub Actions deployment workflow on `dev`.
+- [x] Obtain authorization to test GitHub Pages deployment.
+- [ ] Merge the workflow and site changes from `dev` into `main`.
+- [ ] Set GitHub Pages to deploy from GitHub Actions.
 - [ ] Deploy and verify the live page and HTTPS URL.
 - [ ] Record the final URL and update instructions here.
 
@@ -75,11 +83,15 @@ The page is publicly accessible, presents accurate approved information, works o
 
 ## Validation record
 
-- 2026-11-26: Checked the workspace; it contained only `.git`. Created planning documentation. Application checks are not applicable yet.
+- 2026-11-26: Checked the workspace; it contained only `.git`. Created planning documentation.
+- 2026-11-29: Ran `npm run lint` successfully.
+- 2026-11-29: Ran `npm run build` successfully. Vite generated the production files in `dist`.
+- 2026-11-29: Confirmed the current live URL was serving source HTML and displayed blank because GitHub Pages was not yet deploying the built artifact. The workflow path was corrected from `.github/workflow` to `.github/workflows`.
+- 2026-12-03: Build and lint passed after the privacy edits. Verified both professional links are in the production bundle and the removed details and résumé PDF are absent from the build. Live and browser checks remain pending.
 
 ## Deployment record
 
-- GitHub account/repository: TBD
-- Public URL: TBD
+- GitHub account/repository: `mishalkk/mishalkk.github.io`
+- Public URL: `https://mishalkk.github.io/`
 - Custom domain: none selected
-- Deployment workflow: not created
+- Deployment workflow: `.github/workflows/deploy.yml`, currently on `dev`; pending merge to `main` and first successful deployment

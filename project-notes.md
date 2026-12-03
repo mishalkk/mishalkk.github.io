@@ -11,7 +11,7 @@ The primary audience is recruiters and engineering hiring teams following a job 
 1. Introduction: public name, specific engineering headline, and a short summary.
 2. Experience: a few concrete contributions or problems solved, with outcomes where the user can substantiate them.
 3. Skills: a focused selection supported by experience.
-4. Resume and contact: clear links to the approved PDF and selected professional profiles.
+4. Contact: LinkedIn for inquiries and GitHub as a professional profile. Share the résumé directly with employers.
 5. Projects, later: add only when projects are ready to share.
 
 The final order can change with the supplied content. Professional experience can provide useful evidence without publishing employer code or confidential details.
@@ -37,7 +37,8 @@ Favor clear hierarchy, whitespace, and readable text. Animation, dark mode, a po
 | Hosting | GitHub Pages free tier | Discussed option: serves the production files without a managed backend |
 | Routing | Section anchors | Proposal: avoids unnecessary route handling for one page |
 | Custom domain | Optional, later | No purchase needed for the initial URL |
-| Contact | Email and/or professional links | Pending user's public contact preference |
+| Contact | LinkedIn, with a separate GitHub link | Confirmed: omit the personal email from the site |
+| Résumé PDF | Keep private | Confirmed: no public download |
 | Projects section | Omit until ready | Proposal: keep the published page complete |
 
 ## Information needed as work progresses
@@ -46,8 +47,7 @@ Favor clear hierarchy, whitespace, and readable text. Animation, dark mode, a po
 - Roles, specializations, and audience to emphasize.
 - Short biography and approved professional experience highlights.
 - Technologies actually used and level of experience to communicate.
-- Public LinkedIn/GitHub URLs and preferred contact method.
-- Whether to offer an approved resume PDF and/or portrait.
+- Whether to include a portrait.
 - Preferred visual direction and any reference websites.
 - GitHub account, repository destination, and desired public URL before deployment.
 
