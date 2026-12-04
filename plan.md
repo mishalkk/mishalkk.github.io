@@ -1,6 +1,6 @@
 # Profile website plan
 
-Last updated: 2026-12-04
+Last updated: 2026-12-05
 
 ## Objective
 
@@ -24,7 +24,7 @@ The React, TypeScript, and Vite application has been scaffolded. Initial résum�
 ## Working proposal
 
 - React + TypeScript + Vite.
-- A responsive multi-page profile with Home, Experience, Profile, and Publications pages. Add a Projects page only when public projects are ready.
+- A multi-page profile with Home, Work, and Projects pages. Education is omitted from the website. Home retains the biography, skills, and publications; Projects contains the existing résumé-based write-ups.
 - Free GitHub Pages hosting, initially using its supplied URL.
 - No backend or database in the initial release.
 - Introduction, relevant skills, experience highlights, professional links, and publications.
@@ -48,6 +48,7 @@ The stack and section details remain proposals until implementation begins or th
 - [x] Scaffold the application and development scripts.
 - [ ] Build the responsive multi-page layout and reusable components where useful. Establish the dark archival visual system before styling the individual pages.
 - [x] Add résumé-based content and professional links.
+- [x] Split Work and Projects into separate static page entries with navigation between all three pages.
 - [x] Apply the public profile privacy choices to the site content.
 - [x] Choose Deutsch Gothic for the page heading and retain its redistribution notice.
 - [x] Remove the Old London and Faith Collapsing font files and keep the remaining alternate fonts locally for reference.
@@ -94,8 +95,11 @@ The page is publicly accessible, presents accurate approved information, works o
 - 2026-12-04: Switched the Angel Wish preview to the TTF after its OTF caused an oversized line box. Verified in Edge that all six fonts loaded and their single-line samples had matching heights. Build and lint passed.
 - 2026-12-04: Added Faith Collapsing as a seventh local preview. Lint and build passed; Vite served the font locally and the production build excluded it.
 - 2026-12-04: Removed the preview and selected Deutsch Gothic for the heading. Build and lint passed; verified the dev server serves the simplified page and the production build contains only Deutsch Gothic and its license among the font assets.
+- 2026-12-05: Split Education and Projects out of Home, added four-page navigation, and registered all four HTML entries with Vite. Build, lint, and whitespace checks passed. Verified all built HTML files and referenced local assets exist, and all four dev URLs returned HTTP 200. Narrow/wide visual, keyboard, and white-flash checks remain pending. No deployment performed.
 
 ## Deployment record
+
+Latest local check (2026-12-05): Removed the Education page, its navigation links, and its Vite entry at the owner's request. Build, lint, and whitespace checks passed. Verified the production output contains Home, Work, and Projects with no Education route or degree details. Browser visual checks remain pending.
 
 - GitHub account/repository: `mishalkk/mishalkk.github.io`
 - Public URL: `https://mishalkk.github.io/`

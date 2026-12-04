@@ -21,7 +21,13 @@ function App() {
           </a>
         </p>
       </header>
-
+      <nav aria-label="Main navigation">
+        <a href="/" aria-current="page">Home</a>
+        {' · '}
+        <a href="/work/">Work</a>
+        {' · '}
+        <a href="/projects/">Projects</a>
+      </nav>
       <section>
         <h2>A bit about me</h2>
         <p>
@@ -39,94 +45,6 @@ function App() {
           studying how to break it. Software engineering still feels a lot like
           solving a good puzzle.
         </p>
-      </section>
-
-      <section>
-        <h2>What I&apos;ve been working on</h2>
-
-        <article>
-          <h3>Working Student — AI Development</h3>
-          <p>
-            <strong>Körber</strong> · Berlin, Germany · October 2024 – October
-            2026
-          </p>
-          <ul>
-            <li>
-              Built a reusable Azure deployment setup with Terraform and
-              Terragrunt, saving developers an estimated two or more days of
-              setup time.
-            </li>
-            <li>
-              Contributed backend features and React components to an AI tool
-              for finding test cases and generating test instructions.
-            </li>
-            <li>
-              Built a Django and React dashboard for monitoring equipment energy
-              use and generating reports.
-            </li>
-            <li>
-              Built Databricks pipelines to prepare equipment data for
-              classification.
-            </li>
-            <li>
-              Used SHAP and LIME to interpret model predictions and support
-              equipment troubleshooting.
-            </li>
-          </ul>
-        </article>
-
-        <article>
-          <h3>Software Engineer</h3>
-          <p>
-            <strong>Sinergia Media Labs</strong> · Kochi, Kerala, India ·
-            October 2021 – September 2023
-          </p>
-          <ul>
-            <li>
-              Led backend and REST API work across three client projects at the
-              same time, mainly using Python, Django, PostgreSQL, and MySQL.
-            </li>
-            <li>
-              Built the backend for a React dashboard that monitored
-              manufacturing equipment across multiple countries.
-            </li>
-            <li>
-              Used complex SQL and Celery background jobs to shape machine data
-              for regional reports, while working closely with the frontend
-              developer on Django REST Framework APIs.
-            </li>
-            <li>
-              Helped build a computer-vision tool for checking protective
-              equipment compliance. The tool was adopted and later expanded.
-            </li>
-            <li>
-              Added a chatbot to a client web app to handle common inquiries
-              and reduce routine customer-support requests.
-            </li>
-            <li>
-              Wrote PyTest unit tests and improved the performance and
-              maintainability of legacy code. I started as an intern and was
-              promoted to a full-time Software Engineer.
-            </li>
-          </ul>
-        </article>
-      </section>
-
-      <section>
-        <h2>Education</h2>
-        <article>
-          <h3>M.Sc. in Digital Engineering</h3>
-          <p>
-            Otto von Guericke University Magdeburg · October 2023 – expected
-            October 2027
-          </p>
-        </article>
-        <article>
-          <h3>B.Tech. in Computer Science and Engineering</h3>
-          <p>
-            TKM Institute of Technology · June 2017 – March 2021
-          </p>
-        </article>
       </section>
 
       <section>
@@ -167,37 +85,6 @@ function App() {
             German.
           </li>
         </ul>
-      </section>
-
-      <section>
-        <h2>Projects</h2>
-        <article>
-          <h3>Cross-Domain Anomaly Detection</h3>
-          <p>
-            Compared ten unsupervised anomaly-detection methods using
-            healthcare, finance, cybersecurity, and environmental datasets. I
-            handled the preprocessing, feature engineering, exploratory
-            analysis, and evaluation with precision, recall, F1 score, and
-            AUC-ROC.
-          </p>
-        </article>
-        <article>
-          <h3>Bias Mitigation in AI-Driven HR Systems</h3>
-          <p>
-            Looked into bias in recruitment and performance-evaluation models
-            with Graph Neural Networks to capture relationships between
-            applicant profiles. I explored fairness metrics and mitigation
-            approaches, including the trade-off between accuracy and fairness.
-          </p>
-        </article>
-        <article>
-          <h3>Phishing Website Detection</h3>
-          <p>
-            Built a Python and Django app that uses a Random Forest model to
-            classify websites, with model inference wired into the application
-            flow.
-          </p>
-        </article>
       </section>
 
       <section>

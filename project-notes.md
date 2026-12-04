@@ -1,6 +1,6 @@
 # Brainstorming and decisions
 
-Last updated: 2026-11-26
+Last updated: 2026-12-05
 
 ## Audience and purpose
 
@@ -32,14 +32,14 @@ Favor clear hierarchy, whitespace, and readable text. Animation, dark mode, a po
 | --- | --- | --- |
 | Website purpose | Job application profile | Confirmed by user |
 | Personal projects | Add later | Confirmed: not ready now |
-| Initial layout | One page | Proposal: fits the initial content |
+| Initial layout | Home, Work, and Projects pages | Confirmed by user; Education removed from the website |
 | Frontend | React + TypeScript + Vite | Proposal: React can compile to static assets |
 | Hosting | GitHub Pages free tier | Discussed option: serves the production files without a managed backend |
-| Routing | Section anchors | Proposal: avoids unnecessary route handling for one page |
+| Routing | Vite multi-page entries with ordinary links | Confirmed: clean URLs and direct loads on GitHub Pages without a router |
 | Custom domain | Optional, later | No purchase needed for the initial URL |
 | Contact | LinkedIn, with a separate GitHub link | Confirmed: omit the personal email from the site |
 | Résumé PDF | Keep private | Confirmed: no public download |
-| Projects section | Omit until ready | Proposal: keep the published page complete |
+| Projects page | Existing résumé-based write-ups | Confirmed: no invented demos or source links |
 
 ## Information needed as work progresses
 
