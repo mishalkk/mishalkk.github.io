@@ -1,6 +1,6 @@
 # Profile website plan
 
-Last updated: 2026-12-03
+Last updated: 2026-12-04
 
 ## Objective
 
@@ -49,6 +49,8 @@ The stack and section details remain proposals until implementation begins or th
 - [ ] Build the responsive multi-page layout and reusable components where useful. Establish the dark archival visual system before styling the individual pages.
 - [x] Add résumé-based content and professional links.
 - [x] Apply the public profile privacy choices to the site content.
+- [x] Choose Deutsch Gothic for the page heading and retain its redistribution notice.
+- [x] Remove the Old London and Faith Collapsing font files and keep the remaining alternate fonts locally for reference.
 - [ ] Add page title, description, favicon, and social preview metadata once public details and the final URL are known.
 - [ ] Review all public wording, claims, contact details, and links before publication.
 
@@ -88,6 +90,10 @@ The page is publicly accessible, presents accurate approved information, works o
 - 2026-11-29: Ran `npm run build` successfully. Vite generated the production files in `dist`.
 - 2026-11-29: Confirmed the current live URL was serving source HTML and displayed blank because GitHub Pages was not yet deploying the built artifact. The workflow path was corrected from `.github/workflow` to `.github/workflows`.
 - 2026-12-03: Build and lint passed after the privacy edits. Verified both professional links are in the production bundle and the removed details and résumé PDF are absent from the build. Live and browser checks remain pending.
+- 2026-12-04: Build and lint passed. Headless Edge showed six font samples and one page heading at both narrow and wide window sizes. Vite served all six font files, and the preview was absent from the production build. Visual comparison remains pending.
+- 2026-12-04: Switched the Angel Wish preview to the TTF after its OTF caused an oversized line box. Verified in Edge that all six fonts loaded and their single-line samples had matching heights. Build and lint passed.
+- 2026-12-04: Added Faith Collapsing as a seventh local preview. Lint and build passed; Vite served the font locally and the production build excluded it.
+- 2026-12-04: Removed the preview and selected Deutsch Gothic for the heading. Build and lint passed; verified the dev server serves the simplified page and the production build contains only Deutsch Gothic and its license among the font assets.
 
 ## Deployment record
 

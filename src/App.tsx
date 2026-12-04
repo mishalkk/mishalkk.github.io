@@ -227,6 +227,11 @@ function App() {
           </li>
         </ul>
       </section>
+      {/* <footer>
+        <p>
+          Design inspired by <a href="https://lynnandtonic.com/">Lynn &amp; Tonic</a>.
+        </p>
+      </footer> */}
     </main>
   )
 }
