@@ -4,7 +4,10 @@ function App() {
   return (
     <main>
       <header>
-        <h1>Mishal Kizhakkam Kulangara</h1>
+        <h1>
+          <span className='greeting'>Hi, I'm</span>
+          MISHAL
+        </h1>
         <p>Software Engineer</p>
         <p>
           Based in Germany ·{' '}
