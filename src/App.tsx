@@ -1,127 +1,91 @@
-import './App.css'
 
 function App() {
   return (
-    <main>
-      <header>
-        <h1>
-          <span className='greeting'>Hi, I'm</span>
-          MISHAL
-        </h1>
-        <p>Software Engineer</p>
-        <p>
-          Based in Germany ·{' '}
-          <a
-            href="https://www.linkedin.com/in/mishalkizhakkamkulangara"
-            target="_blank"
-            rel="noreferrer"
-          >
-            LinkedIn
-          </a>{' '}
-          ·{' '}
-          <a href="https://github.com/mishalkk" target="_blank" rel="noreferrer">
-            GitHub
-          </a>
-        </p>
-      </header>
+    <main className='home-page'>
       <nav aria-label="Main navigation">
         <a href="/" aria-current="page">Home</a>
-        {' · '}
-        <a href="/work/">Work</a>
-        {' · '}
-        <a href="/projects/">Projects</a>
+
+        <div className="nav-right">
+          <a href="/work/">Work</a>
+          <a href="/projects/">Projects</a>
+        </div>
       </nav>
-      <section>
-        <h2>A bit about me</h2>
+      <header>
+        <h1>
+          <span className='greeting'>Hi, I'm</span> MISHAL
+        </h1>
+        <div className="home-contact">
+          <p>
+            <a href="https://www.linkedin.com/in/mishalkizhakkamkulangara" target="_blank" rel="noreferrer">LINKEDIN</a>
+            <a href="https://github.com/mishalkk" target="_blank" rel="noreferrer">GITHUB</a>
+            <a href="mailto:mishalkk38@gmail.com">MISHALKK38@GMAIL.COM</a>
+          </p>
+          </div>
+      </header>
+      <div className="home-content">
+        <section className="introduction">
+          <h2>A bit about me</h2>
+          <p>
+            I’m an older Gen Z who grew up with Courage the Cowardly Dog,
+            Samurai Jack, The Lord of the Rings, and GTA—you name it.
+          </p>
+          <p>
+            Sci-fi movies and video games sparked my interest in technology.
+            Eventually, I started fixing bugs that got in the way of playing
+            video games, and that curiosity led to a computer science degree and
+            a career in software. I’ve always found building something from
+            scratch more fun than figuring out how to break it. Writing software
+            still feels a lot like solving a good puzzle.
+          </p>
+          <p>
+            These days, I work as a software engineer, building Python backends,
+            cloud infrastructure, and applied AI projects. I enjoy working
+            through tricky problems and making things that people can actually use.
+          </p>
+          <p>
+            But we don’t have to talk about software. Favourite video games,
+            music and artists, films and TV, nerdy science stuff, philosophy,
+            fantasy and detective novels—I’m happy to talk about anything and
+            everything we know about or would like to know about.
+          </p>
+          <p>
+            This site is home to the different things I’m into. Have a look
+            around—there’s more to explore on the other pages.
+          </p>
+        </section>
+        <section>
+          <h2>Publications</h2>
+          <ul>
+            <li>
+              <a
+                href="https://ceur-ws.org/Vol-3839/paper1.pdf"
+                target="_blank"
+                rel="noreferrer"
+              >
+                A Comprehensive Strategy to Bias Mitigation in Human Resource
+                Decision Systems
+              </a>{' '}
+              · CEUR Workshop Proceedings · November 2024
+            </li>
+            <li>
+              <a
+                href="https://www.ijert.org/phishing-website-detection-using-ml"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Detecting Phishing Websites Using Machine Learning
+              </a>{' '}
+              · International Journal of Engineering Research &amp; Technology ·
+              August 2021
+            </li>
+          </ul>
+        </section>
+      </div>
+      <footer>
         <p>
-          I&apos;m a software engineer with more than three years of experience
-          building Python backends, cloud infrastructure, and applied AI
-          projects. I enjoy taking on tricky technical problems and turning
-          them into useful things people can actually use.
+          This site’s colors and theme are inspired by <cite>Samurai Champloo</cite> —firmly in my all-time top three anime. Consider it a little tribute.
         </p>
-        <p>
-          My interest in technology started with video games, especially games
-          that made me think my way through a problem. Eventually I started
-          fixing bugs that got in the way of playing them, and that curiosity
-          turned into a computer science degree and a career in software.
-          Building something from scratch is much more fun to me than just
-          studying how to break it. Software engineering still feels a lot like
-          solving a good puzzle.
-        </p>
-      </section>
-
-      <section>
-        <h2>Things I work with</h2>
-        <ul>
-          <li>
-            <strong>Languages:</strong> Python, SQL, JavaScript, and C#
-            (foundational knowledge).
-          </li>
-          <li>
-            <strong>Backend &amp; web:</strong> Django, Django REST Framework,
-            FastAPI, Flask, Streamlit, REST APIs, Celery, HTML, CSS, and React
-            (fundamentals).
-          </li>
-          <li>
-            <strong>Data:</strong> PostgreSQL, MySQL, SQL Server, Databricks,
-            MLflow, data preprocessing, and complex SQL queries.
-          </li>
-          <li>
-            <strong>Cloud &amp; DevOps:</strong> Azure, AWS, Docker, Terraform,
-            Terragrunt, GitHub Actions, Azure Web Apps, Azure Container
-            Registry, and CI/CD.
-          </li>
-          <li>
-            <strong>AI &amp; machine learning:</strong> semantic search, vector
-            embeddings, anomaly detection, computer vision, YOLO, explainable
-            AI, SHAP, and model evaluation.
-          </li>
-          <li>
-            <strong>Tools:</strong> PyTest, Git, Swagger, GitHub Copilot, VS
-            Code, PyCharm, Grafana, Jira, and n8n.
-          </li>
-          <li>
-            <strong>Operating systems:</strong> Linux (Ubuntu) and Windows.
-          </li>
-          <li>
-            <strong>Languages I speak:</strong> fluent English and beginner
-            German.
-          </li>
-        </ul>
-      </section>
-
-      <section>
-        <h2>Publications</h2>
-        <ul>
-          <li>
-            <a
-              href="https://ceur-ws.org/Vol-3839/paper1.pdf"
-              target="_blank"
-              rel="noreferrer"
-            >
-              A Comprehensive Strategy to Bias Mitigation in Human Resource
-              Decision Systems
-            </a>{' '}
-            · CEUR Workshop Proceedings · November 2024
-          </li>
-          <li>
-            <a
-              href="https://www.ijert.org/phishing-website-detection-using-ml"
-              target="_blank"
-              rel="noreferrer"
-            >
-              Detecting Phishing Websites Using Machine Learning
-            </a>{' '}
-            · International Journal of Engineering Research &amp; Technology ·
-            August 2021
-          </li>
-        </ul>
-      </section>
-      {/* <footer>
-        <p>
-          Design inspired by <a href="https://lynnandtonic.com/">Lynn &amp; Tonic</a>.
-        </p>
-      </footer> */}
+      </footer>
     </main>
   )
 }
