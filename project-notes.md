@@ -1,10 +1,10 @@
 # Brainstorming and decisions
 
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 ## Audience and purpose
 
-The primary audience is recruiters and engineering hiring teams following a job application link. The page should quickly answer: Who is this engineer? What can they do? What relevant work have they done? How can I contact them or read their resume?
+The website is a personal introduction, not a sales pitch to an organisation. It should let people know who Mishal is and what he is into, with a natural, conversational voice. Work is one part of that identity, not the whole introduction.
 
 ## Proposed content order
 
@@ -40,6 +40,9 @@ Favor clear hierarchy, whitespace, and readable text. Animation, dark mode, a po
 | Contact | LinkedIn, with a separate GitHub link | Confirmed: omit the personal email from the site |
 | Résumé PDF | Keep private | Confirmed: no public download |
 | Projects page | Existing résumé-based write-ups | Confirmed: no invented demos or source links |
+| Introduction | Approved conversational biography with a personal-letter layout | Confirmed 2026-12-07: retain existing fonts and colours, left alignment, comfortable reading width, generous paragraph spacing, and “A bit about me”; no extra emphasis on childhood references |
+| Interest pages | Link interests in the introduction to dedicated pages as they become available | Confirmed future direction: most interests will have their own pages; do not add placeholder links or a separate menu of cards |
+| Existing Instagram/email line | Leave untouched for now | Deferred by owner 2026-12-07; public email approval remains unresolved |
 
 ## Information needed as work progresses
 

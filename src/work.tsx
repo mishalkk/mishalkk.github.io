@@ -1,8 +1,9 @@
 import { createRoot } from "react-dom/client";
 import './App.css'
+import './work.css'
 
 createRoot(document.getElementById('root')!).render(
-    <main>
+    <main className="work-page">
         <nav aria-label="Main navigation">
             <a href="/">Home</a>{' · '}
             <a href="/work/" aria-current="page">Work</a>{' · '}
@@ -12,6 +13,46 @@ createRoot(document.getElementById('root')!).render(
         <header>
             <h1>Work and Industry Experience</h1>
         </header>
+        <section>
+          <h2>What I work with</h2>
+          <ul>
+            <li>
+              <strong>Languages:</strong> Python, SQL, JavaScript, and C#
+              (foundational knowledge).
+            </li>
+            <li>
+              <strong>Backend &amp; web:</strong> Django, Django REST Framework,
+              FastAPI, Flask, Streamlit, REST APIs, Celery, HTML, CSS, and React
+              (fundamentals).
+            </li>
+            <li>
+              <strong>Data:</strong> PostgreSQL, MySQL, SQL Server, Databricks,
+              MLflow, data preprocessing, and complex SQL queries.
+            </li>
+            <li>
+              <strong>Cloud &amp; DevOps:</strong> Azure, AWS, Docker, Terraform,
+              Terragrunt, GitHub Actions, Azure Web Apps, Azure Container
+              Registry, and CI/CD.
+            </li>
+            <li>
+              <strong>AI &amp; machine learning:</strong> semantic search, vector
+              embeddings, anomaly detection, computer vision, YOLO, explainable
+              AI, SHAP, and model evaluation.
+            </li>
+            <li>
+              <strong>Tools:</strong> PyTest, Git, Swagger, GitHub Copilot, VS
+              Code, PyCharm, Grafana, Jira, and n8n.
+            </li>
+            <li>
+              <strong>Operating systems:</strong> Linux (Ubuntu) and Windows.
+            </li>
+            <li>
+              <strong>Languages I speak:</strong> fluent English and beginner
+              German.
+            </li>
+          </ul>
+        </section>
+
         <article>
           <h2>Working Student — AI Development</h2>
           <p>

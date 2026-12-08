@@ -1,19 +1,21 @@
 # Profile website plan
 
-Last updated: 2026-12-05
+Last updated: 2026-12-07
 
 ## Objective
 
-Create a professional personal website that can be submitted as a profile URL in software engineering job applications. Publish a complete initial page, then expand it with personal projects as they become available.
+Create a personal website that introduces Mishal and his interests without sounding like a sales pitch to an organisation. Keep work available as one part of the site, and expand with dedicated interest pages as they become available.
 
 ## Current status
+
+The owner-approved personal introduction and scoped letter-style spacing are implemented. Existing fonts, colours, and the Instagram/email line are unchanged. Interest links will be added only when their dedicated pages exist.
 
 The React, TypeScript, and Vite application has been scaffolded. Initial résumé-based content and a GitHub Pages workflow have been created on the `dev` branch. The production deployment has not yet succeeded; the workflow must be merged to `main`, GitHub Pages must use GitHub Actions, and the live page must be verified.
 
 ## Confirmed requirements
 
 - The owner is a software engineer applying for jobs.
-- The website should present a professional profile.
+- The website should introduce the owner and his interests naturally, rather than sell him to an organisation (updated 2026-12-07).
 - Hosting cost is a concern. React and free GitHub Pages hosting have been discussed as a viable approach.
 - The public GitHub Pages destination is `https://mishalkk.github.io/`.
 - The owner supplied a résumé as the source for the initial profile content.
@@ -76,6 +78,7 @@ The stack and section details remain proposals until implementation begins or th
 
 ### 5. Later improvements
 
+- [ ] Create dedicated interest pages and link the relevant interests from the introduction as those pages become available; no placeholder links or separate card menu.
 - [ ] Add project entries with a short problem statement, contribution, technologies, and working demo/source links where available.
 - [ ] Consider a custom domain if desired.
 - [ ] Revisit optional features only when they improve the profile.
@@ -86,6 +89,7 @@ The page is publicly accessible, presents accurate approved information, works o
 
 ## Validation record
 
+- 2026-12-07: Added the approved personal introduction and introduction-only reading width, left alignment, line height, and paragraph spacing. Production build (including TypeScript checks), lint, and `git diff --check` passed. Vite retains the default `/` base for the user site; no asset paths or navigation links changed. Narrow/wide browser inspection and keyboard checks were not performed for this change. Existing Instagram/email wording was intentionally left untouched; no deployment performed.
 - 2026-11-26: Checked the workspace; it contained only `.git`. Created planning documentation.
 - 2026-11-29: Ran `npm run lint` successfully.
 - 2026-11-29: Ran `npm run build` successfully. Vite generated the production files in `dist`.

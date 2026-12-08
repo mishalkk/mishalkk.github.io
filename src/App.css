@@ -1,13 +1,15 @@
+/* Shared styles */
+
 main {
   max-width: 42rem;
-  margin-left: auto;
-  margin-right: auto;
-  padding-left: 1.5rem;
-  padding-right: 1.5rem;
+  margin-inline: auto;
+  padding-inline: 1.5rem;
   font-family: "IM Fell English", Georgia, serif;
 }
 
 main > header h1 {
+  display: table;
+  margin-inline: auto;
   font-weight: 400;
   font-size: clamp(2.5rem, 7vw, 6rem);
   line-height: 1.05;
@@ -18,13 +20,39 @@ main > header h1 + p {
   margin-top: 0;
 }
 
-.greeting {
-  display: block;
-  font-size: 1.25rem;
-  margin-bottom: 0.25rem;
-}
-
 a {
   color: #b8afa3;
   text-decoration: none;
+}
+
+/* Homepage styles */
+
+.home-page {
+  text-align: center;
+}
+
+.home-page .greeting {
+  display: block;
+  font-size: 1.25rem;
+  margin-bottom: 0.25rem;
+  text-align: left;
+}
+
+.home-page .introduction {
+  margin-block: 2.5rem;
+}
+
+.home-page .introduction p {
+  margin-block: 0 1.5em;
+  line-height: 1.75;
+  text-align: center;
+}
+
+.home-page ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.home-page li + li {
+  margin-top: 1rem;
 }

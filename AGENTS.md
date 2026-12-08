@@ -1,5 +1,10 @@
 # Project instructions
 
+## Next session reminder
+
+- At the start of the next session, remind the owner: “Change the introduction, you are not just a software engineer.”
+- Discuss the new introduction with the owner before changing it; do not invent personal claims.
+
 ## Purpose
 
 Build a polished personal profile website for a software engineer to link in job applications. The initial release should stand on its own without personal projects; project links will be added when those projects are ready.
@@ -13,6 +18,7 @@ Build a polished personal profile website for a software engineer to link in job
 
 ## Working process
 
+- Never switch from Plan mode to Build mode or another editing-capable agent on the owner's behalf. Only the owner may switch modes using the harness controls. A request such as “do it” is not a mode switch: if still in Plan mode, explain that the owner must switch agents before implementation. Never bypass Plan mode restrictions.
 - Read `plan.md` and `project-notes.md` before starting substantial work.
 - Keep the status, checklist, decisions, and unresolved questions current as work progresses.
 - Distinguish confirmed requirements, working assumptions, and optional ideas.
