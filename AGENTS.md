@@ -1,10 +1,5 @@
 # Project instructions
 
-## Next session reminder
-
-- At the start of the next session, remind the owner: “Change the introduction, you are not just a software engineer.”
-- Discuss the new introduction with the owner before changing it; do not invent personal claims.
-
 ## Purpose
 
 Build a polished personal profile website for a software engineer to link in job applications. The initial release should stand on its own without personal projects; project links will be added when those projects are ready.

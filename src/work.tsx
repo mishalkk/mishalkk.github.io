@@ -1,6 +1,4 @@
 import { createRoot } from "react-dom/client";
-import './App.css'
-import './work.css'
 
 createRoot(document.getElementById('root')!).render(
     <main className="work-page">

@@ -1,6 +1,6 @@
 # Brainstorming and decisions
 
-Last updated: 2026-12-07
+Last updated: 2026-12-08
 
 ## Audience and purpose
 
@@ -40,7 +40,8 @@ Favor clear hierarchy, whitespace, and readable text. Animation, dark mode, a po
 | Contact | LinkedIn, with a separate GitHub link | Confirmed: omit the personal email from the site |
 | Résumé PDF | Keep private | Confirmed: no public download |
 | Projects page | Existing résumé-based write-ups | Confirmed: no invented demos or source links |
-| Introduction | Approved conversational biography with a personal-letter layout | Confirmed 2026-12-07: retain existing fonts and colours, left alignment, comfortable reading width, generous paragraph spacing, and “A bit about me”; no extra emphasis on childhood references |
+| Introduction | Approved conversational biography retained | Introduction completed; reminder removed 2026-12-08. Previous presentation styling removed for the redesign; wording unchanged |
+| Visual design | Unstyled baseline pending a new design | Confirmed 2026-12-08: remove all existing CSS, its imports, and font stylesheet links; retain content and navigation |
 | Interest pages | Link interests in the introduction to dedicated pages as they become available | Confirmed future direction: most interests will have their own pages; do not add placeholder links or a separate menu of cards |
 | Existing Instagram/email line | Leave untouched for now | Deferred by owner 2026-12-07; public email approval remains unresolved |
 
