@@ -1,0 +1,36 @@
+.projects-page h1 {
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  line-height: 1.1;
+}
+
+.projects-page article {
+  width: calc(50% - 2rem);
+  margin-block: 2rem;
+}
+
+.projects-page h2 {
+  color: #E33412;
+}
+
+/* Publication Section */
+.projects-page .publications {
+  width: calc(50% - 2rem);
+  margin-block: 2rem;
+}
+
+.projects-page .publications a {
+  color: #E33412;
+}
+
+
+@media (max-width: 768px) {
+  .projects-page article {
+    width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .projects-page .publications {
+    width: 100%;
+  }
+}

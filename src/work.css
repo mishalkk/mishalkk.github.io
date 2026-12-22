@@ -1,0 +1,26 @@
+.work-page h1 {
+  font-size: clamp(2.5rem, 7vw, 6rem);
+  line-height: 1.1;
+  max-width: 16ch;
+}
+
+.work-page section,
+.work-page article {
+  width: calc(50% - 2rem);
+}
+
+.work-page h2 {
+  color: #E33412;
+}
+
+.work-page article {
+  margin-block: 2rem;
+}
+
+@media (max-width: 768px) {
+  .work-page section,
+  .work-page article {
+    width: 100%;
+  }
+}
+
