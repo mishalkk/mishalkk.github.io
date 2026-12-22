@@ -1,5 +1,138 @@
 body {
+    background-color: #FFE39A;
+    color: #17150D;
+    margin: 0;
+    padding: 1.5rem;
+    font-family: 'Inter', sans-serif;
+}
+
+h1 {
+    font-family: 'Anton', sans-serif;
+    font-weight: 400;
+}
+
+h2, h3, h4, h5, h6, nav {
+  font-family: 'Bebas Neue', sans-serif;
+  font-weight: 400;
+}
+
+/* Nav Bar */
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  color: #17150D;
+}
+
+.nav-right {
+  display: flex;
+  gap: 1.5rem;
+}
+
+nav a {
+  color: inherit;
+}
+/* Header */
+
+.home-page > header {
+    width: fit-content;
+    max-width: 100%;
+    padding-right: 0.5rem;
+}
+
+.home-page h1 {
+  font-size: clamp(4rem, 20vw, 12rem);
+  line-height: 1;
+  margin-block: 2rem;
+}
+
+.home-page .greeting {
+  display: block;
+  font-size: 0.45em;
+  margin-bottom: 0.25em;
+}
+
+.home-contact {
+  background-color: #E33412;
+  padding: 1rem 1.5rem;
+  font-family: 'Anton', sans-serif;
+  font-weight: 400;
+  font-size: 1.125rem;
+  color: #ffe9b0;
+  contain: inline-size;
+  width: calc(100% + 2rem);
+  box-sizing: border-box;
+}
+
+.home-contact p {
   margin: 0;
-  background-color: black;
-  color: #FF0F0F;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.home-contact a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.home-content {
+  width: calc(50% - 2rem);
+}
+
+.home-content a {
+  color: #E33412;
+  text-decoration: none;
+}
+
+/* Footer */
+
+.home-page footer {
+  background-color: #17150D;
+  color: #FFE39A;
+  padding: 1.5rem;
+  margin: 3rem -1.5rem -1.5rem;
+}
+
+.home-page footer p {
+  margin: 0;
+}
+
+/* Smaller View */
+@media (max-width: 768px) {
+  body {
+    padding: 1rem;
+  }
+
+  .home-page > header {
+    width: 100%;
+    padding-right: 0;
+  }
+
+  .home-contact {
+    width: 100%;
+    contain: none;
+    padding: 1rem;
+  }
+
+  .home-contact a {
+    overflow-wrap: anywhere;
+    min-width: 0;
+  }
+
+  .home-content {
+    width: 100%;
+  }
+
+  .nav-right {
+    gap: 1rem;
+  }
+
+  .home-page footer {
+    padding: 1rem;
+    margin: 2rem -1rem -1rem;
+  }
 }

@@ -1,24 +1,26 @@
 # Profile website plan
 
-Last updated: 2026-12-05
+Last updated: 2026-12-08
 
 ## Objective
 
-Create a professional personal website that can be submitted as a profile URL in software engineering job applications. Publish a complete initial page, then expand it with personal projects as they become available.
+Create a personal website that introduces Mishal and his interests without sounding like a sales pitch to an organisation. Keep work available as one part of the site, and expand with dedicated interest pages as they become available.
 
 ## Current status
+
+The owner-approved personal introduction is retained. All existing CSS, CSS imports, and font stylesheet links have been removed at the owner's request to prepare for a new design. The pages now use browser-default styling; content and navigation are unchanged. The completed introduction reminder has been removed from `AGENTS.md`. Interest links will be added only when their dedicated pages exist.
 
 The React, TypeScript, and Vite application has been scaffolded. Initial résumé-based content and a GitHub Pages workflow have been created on the `dev` branch. The production deployment has not yet succeeded; the workflow must be merged to `main`, GitHub Pages must use GitHub Actions, and the live page must be verified.
 
 ## Confirmed requirements
 
 - The owner is a software engineer applying for jobs.
-- The website should present a professional profile.
+- The website should introduce the owner and his interests naturally, rather than sell him to an organisation (updated 2026-12-07).
 - Hosting cost is a concern. React and free GitHub Pages hosting have been discussed as a viable approach.
 - The public GitHub Pages destination is `https://mishalkk.github.io/`.
 - The owner supplied a résumé as the source for the initial profile content.
 - Use LinkedIn for public contact, show Germany as the profile location, omit GPAs and the résumé PDF, and describe employer and client work without internal names or implementation details.
-- The visual direction is a dark, gothic-inspired archival profile: an almost-black background, warm light text, traditional serif display typography, restrained accents, and subtle ornamental details. It must remain readable and professional for recruiters.
+- The previous visual direction is retired. Start from an unstyled site; the owner will provide a new design direction (2026-12-08).
 - The initial site will use multiple pages rather than a single long page.
 
 ## Working proposal
@@ -40,13 +42,13 @@ The stack and section details remain proposals until implementation begins or th
 - [x] Create persistent agent instructions, a plan, and brainstorming notes.
 - [x] Obtain public name, role, biography, relevant experience, skills, and professional links from the supplied résumé.
 - [x] Obtain résumé project and publication details from the supplied résumé.
-- [x] Choose visual direction: a dark, gothic-inspired archival profile. A portrait remains undecided.
+- [ ] Choose the replacement visual direction. The previous dark archival design is retired; a portrait remains undecided.
 - [x] Confirm React, TypeScript, Vite, and the GitHub repository destination.
 
 ### 2. Initial implementation
 
 - [x] Scaffold the application and development scripts.
-- [ ] Build the responsive multi-page layout and reusable components where useful. Establish the dark archival visual system before styling the individual pages.
+- [ ] Build the responsive multi-page layout and reusable components where useful after the new design is agreed.
 - [x] Add résumé-based content and professional links.
 - [x] Split Work and Projects into separate static page entries with navigation between all three pages.
 - [x] Apply the public profile privacy choices to the site content.
@@ -76,6 +78,7 @@ The stack and section details remain proposals until implementation begins or th
 
 ### 5. Later improvements
 
+- [ ] Create dedicated interest pages and link the relevant interests from the introduction as those pages become available; no placeholder links or separate card menu.
 - [ ] Add project entries with a short problem statement, contribution, technologies, and working demo/source links where available.
 - [ ] Consider a custom domain if desired.
 - [ ] Revisit optional features only when they improve the profile.
@@ -86,6 +89,8 @@ The page is publicly accessible, presents accurate approved information, works o
 
 ## Validation record
 
+- 2026-12-08: Removed all three source CSS files, their imports, and local/external stylesheet links from the HTML files. Production build (including TypeScript checks), lint, and `git diff --check` passed. Build output contains Home, Work, and Projects with no generated CSS. Source scan found no remaining CSS references or inline styles in `src`. Browser visual and keyboard checks were not performed. No deployment performed.
+- 2026-12-07: Added the approved personal introduction and introduction-only reading width, left alignment, line height, and paragraph spacing. Production build (including TypeScript checks), lint, and `git diff --check` passed. Vite retains the default `/` base for the user site; no asset paths or navigation links changed. Narrow/wide browser inspection and keyboard checks were not performed for this change. Existing Instagram/email wording was intentionally left untouched; no deployment performed.
 - 2026-11-26: Checked the workspace; it contained only `.git`. Created planning documentation.
 - 2026-11-29: Ran `npm run lint` successfully.
 - 2026-11-29: Ran `npm run build` successfully. Vite generated the production files in `dist`.
