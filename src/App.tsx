@@ -53,33 +53,6 @@ function App() {
             around—there’s more to explore on the other pages.
           </p>
         </section>
-        <section>
-          <h2>Publications</h2>
-          <ul>
-            <li>
-              <a
-                href="https://ceur-ws.org/Vol-3839/paper1.pdf"
-                target="_blank"
-                rel="noreferrer"
-              >
-                A Comprehensive Strategy to Bias Mitigation in Human Resource
-                Decision Systems
-              </a>{' '}
-              · CEUR Workshop Proceedings · November 2024
-            </li>
-            <li>
-              <a
-                href="https://www.ijert.org/phishing-website-detection-using-ml"
-                target="_blank"
-                rel="noreferrer"
-              >
-                Detecting Phishing Websites Using Machine Learning
-              </a>{' '}
-              · International Journal of Engineering Research &amp; Technology ·
-              August 2021
-            </li>
-          </ul>
-        </section>
       </div>
       <footer>
         <p>
